@@ -1,0 +1,83 @@
+device: cuda | torch 2.11.0+cu130
+split and crops: Stage 1 output not found, rebuilding from the same seed
+81,444 images under /kaggle/input
+split
+train              70444
+distractor          9000
+negative_source     1000
+query_source        1000
+12,000 queries
+rebuilt model vs TorchScript model, cosine similarity on 16 images: min 1.00000
+reference 320 px: 10x10 grid, 30 regions, window sides [10, 7, 5, 3] cells
+reference 640 px: 20x20 grid, 30 regions, window sides [20, 14, 10, 6] cells
+  ref: 48/10,000 (8s)
+  ref: 1,008/10,000 (42s)
+  ref: 1,968/10,000 (82s)
+  ref: 2,928/10,000 (122s)
+  ref: 3,888/10,000 (163s)
+  ref: 4,848/10,000 (205s)
+  ref: 5,808/10,000 (246s)
+  ref: 6,768/10,000 (286s)
+  ref: 7,728/10,000 (327s)
+  ref: 8,688/10,000 (368s)
+  ref: 9,648/10,000 (409s)
+  neg_full: 48/1,000 (3s)
+  neg_full: 1,000/1,000 (15s)
+  queries: 8/2,000 source images (2s)
+  queries: 168/2,000 source images (9s)
+  queries: 328/2,000 source images (16s)
+  queries: 488/2,000 source images (23s)
+  queries: 648/2,000 source images (30s)
+  queries: 808/2,000 source images (38s)
+  queries: 968/2,000 source images (45s)
+  queries: 1,128/2,000 source images (52s)
+  queries: 1,288/2,000 source images (59s)
+  queries: 1,448/2,000 source images (65s)
+  queries: 1,608/2,000 source images (72s)
+  queries: 1,768/2,000 source images (79s)
+  queries: 1,928/2,000 source images (86s)
+references: {320: (10000, 30, 512), 640: (10000, 30, 512)} | queries: (12000, 512) | unreadable: 0
+query sources with at least one duplicate in the reference set: 7 of 1000
+dropped 12 negative sources (duplicate in reference set or unreadable), 0 unreadable query sources
+recall@1 by crop area
+                             100%  75%  50%    25%    10%     5%
+method                                                          
+whole image, reference 320    1.0  1.0  1.0  0.996  0.901  0.492
+30 regions, reference 320     1.0  1.0  1.0  0.999  0.976  0.744
+exact region, reference 320   1.0  1.0  1.0  0.999  0.983  0.788
+whole image, reference 640    1.0  1.0  1.0  0.999  0.967  0.808
+30 regions, reference 640     1.0  1.0  1.0  1.000  0.998  0.959
+exact region, reference 640   1.0  1.0  1.0  1.000  0.999  0.980
+
+uAP by crop area
+                            100%  75%  50%    25%    10%     5%
+method                                                         
+whole image, reference 320   1.0  1.0  1.0  0.995  0.830  0.271
+30 regions, reference 320    1.0  1.0  1.0  0.999  0.957  0.547
+whole image, reference 640   1.0  1.0  1.0  0.998  0.946  0.654
+30 regions, reference 640    1.0  1.0  1.0  1.000  0.997  0.936
+
+true-pair similarity by crop area
+                              100%    75%    50%    25%    10%     5%
+method                                                               
+whole image, reference 320   1.000  0.881  0.758  0.549  0.348  0.244
+30 regions, reference 320    1.000  0.881  0.804  0.665  0.476  0.356
+exact region, reference 320  1.000  0.908  0.841  0.699  0.510  0.375
+whole image, reference 640   0.769  0.765  0.741  0.645  0.463  0.347
+30 regions, reference 640    0.769  0.767  0.807  0.827  0.677  0.527
+exact region, reference 640  0.769  0.799  0.851  0.893  0.775  0.624
+
+negative top-1 similarity by crop area
+                             100%    75%    50%    25%    10%     5%
+method                                                              
+whole image, reference 320  0.288  0.281  0.276  0.266  0.256  0.251
+30 regions, reference 320   0.315  0.310  0.307  0.305  0.307  0.309
+whole image, reference 640  0.297  0.295  0.295  0.291  0.285  0.281
+30 regions, reference 640   0.320  0.319  0.321  0.323  0.325  0.328
+
+region overlap (IoU) by crop area
+                            100%    75%    50%    25%    10%     5%
+method                                                             
+30 regions, reference 320  1.000  0.742  0.641  0.596  0.429  0.309
+30 regions, reference 640  0.995  0.725  0.645  0.620  0.472  0.367
+

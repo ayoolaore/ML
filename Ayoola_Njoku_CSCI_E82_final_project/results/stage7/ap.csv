@@ -1,0 +1,316 @@
+method,condition,frac,AP
+SIFT,clean,1.0,0.9958815397957346
+SIFT,clean,0.5,0.9869871175039457
+SIFT,clean,0.25,0.9825246516239383
+SIFT,clean,0.1,0.9373535852193929
+SIFT,clean,0.05,0.8610265597600133
+SIFT,lighting,1.0,0.9823323410519285
+SIFT,lighting,0.5,0.9749900667405214
+SIFT,lighting,0.25,0.9589960259534603
+SIFT,lighting,0.1,0.909949693198703
+SIFT,lighting,0.05,0.7983631371286962
+SIFT,combined,1.0,0.9514649119963422
+SIFT,combined,0.5,0.9095203647877791
+SIFT,combined,0.25,0.8559706203023713
+SIFT,combined,0.1,0.7990641454041694
+SIFT,combined,0.05,0.7184785659829946
+SIFT,tone,1.0,0.9847916898541195
+SIFT,tone,0.5,0.9804788339239154
+SIFT,tone,0.25,0.9616766834920087
+SIFT,tone,0.1,0.913430782490736
+SIFT,tone,0.05,0.7863602974029665
+SIFT,spotlight,1.0,0.9802413410725745
+SIFT,spotlight,0.5,0.9668498618659369
+SIFT,spotlight,0.25,0.9576238115011496
+SIFT,spotlight,0.1,0.8913753273544206
+SIFT,spotlight,0.05,0.769056477344915
+SIFT,hard shadows,1.0,0.9694297025945975
+SIFT,hard shadows,0.5,0.9731025504893349
+SIFT,hard shadows,0.25,0.9626027575880715
+SIFT,hard shadows,0.1,0.8546020143655064
+SIFT,hard shadows,0.05,0.6534928564438192
+SIFT,reflection,1.0,0.9863412172089947
+SIFT,reflection,0.5,0.9769869757582897
+SIFT,reflection,0.25,0.9763493405681193
+SIFT,reflection,0.1,0.9195053610123888
+SIFT,reflection,0.05,0.8195650080175175
+SIFT,low light,1.0,0.9872102622103631
+SIFT,low light,0.5,0.9777673690187643
+SIFT,low light,0.25,0.9748780259348722
+SIFT,low light,0.1,0.9285263654834488
+SIFT,low light,0.05,0.8438851864599175
+SIFT,unseen combined,1.0,0.8397372238239806
+SIFT,unseen combined,0.5,0.7531716289265276
+SIFT,unseen combined,0.25,0.7586475721880768
+SIFT,unseen combined,0.1,0.6962732408161596
+SIFT,unseen combined,0.05,0.580462451946949
+released,clean,1.0,0.9998245290491345
+released,clean,0.5,1.0
+released,clean,0.25,0.9998653020482247
+released,clean,0.1,0.9998438358210431
+released,clean,0.05,0.9588644375228847
+released,lighting,1.0,0.9882997660156416
+released,lighting,0.5,0.9908478215123635
+released,lighting,0.25,0.9720147163707262
+released,lighting,0.1,0.9020188270216756
+released,lighting,0.05,0.733102920618458
+released,combined,1.0,0.9590827839144329
+released,combined,0.5,0.9605564854279847
+released,combined,0.25,0.9578665361005623
+released,combined,0.1,0.8230352263833104
+released,combined,0.05,0.6703123667246025
+released,tone,1.0,0.9841054916520187
+released,tone,0.5,0.9963987870738892
+released,tone,0.25,0.994974066470816
+released,tone,0.1,0.9766606234802814
+released,tone,0.05,0.9158439226888637
+released,spotlight,1.0,0.9921089794188096
+released,spotlight,0.5,0.9906527484991394
+released,spotlight,0.25,0.9805589521561945
+released,spotlight,0.1,0.8959519087143122
+released,spotlight,0.05,0.7105286294320252
+released,hard shadows,1.0,0.7261433820738483
+released,hard shadows,0.5,0.7470798900529763
+released,hard shadows,0.25,0.6893718339226804
+released,hard shadows,0.1,0.5398969831822696
+released,hard shadows,0.05,0.5381906634635785
+released,reflection,1.0,0.9985428295783663
+released,reflection,0.5,0.9998026258836286
+released,reflection,0.25,0.998326078133651
+released,reflection,0.1,0.9846321111991834
+released,reflection,0.05,0.8750141670261531
+released,low light,1.0,0.9937103015728352
+released,low light,0.5,0.9984396642922283
+released,low light,0.25,0.9942949686424125
+released,low light,0.1,0.99105792534993
+released,low light,0.05,0.9566379519914796
+released,unseen combined,1.0,0.7682582469806516
+released,unseen combined,0.5,0.7339283076031771
+released,unseen combined,0.25,0.7801432403272175
+released,unseen combined,0.1,0.6277804326514898
+released,unseen combined,0.05,0.4522545900963796
+trained,clean,1.0,1.0
+trained,clean,0.5,1.0
+trained,clean,0.25,1.0
+trained,clean,0.1,0.9999779249448123
+trained,clean,0.05,0.9882460641909543
+trained,lighting,1.0,0.9999333313579369
+trained,lighting,0.5,0.9999557027225902
+trained,lighting,0.25,0.9988555954347658
+trained,lighting,0.1,0.9943244962684088
+trained,lighting,0.05,0.9529684429187628
+trained,combined,1.0,0.9993673880510296
+trained,combined,0.5,0.9992015358834225
+trained,combined,0.25,0.9982421414120126
+trained,combined,0.1,0.9784817380723705
+trained,combined,0.05,0.9233111260648967
+trained,tone,1.0,0.9815517536236906
+trained,tone,0.5,0.9920152589230621
+trained,tone,0.25,0.9931225456787426
+trained,tone,0.1,0.9685058703730874
+trained,tone,0.05,0.9034013273175245
+trained,spotlight,1.0,1.0
+trained,spotlight,0.5,0.9999134199134199
+trained,spotlight,0.25,1.0
+trained,spotlight,0.1,0.9968325560475504
+trained,spotlight,0.05,0.9664367197704897
+trained,hard shadows,1.0,0.7059556650980984
+trained,hard shadows,0.5,0.7263806529927782
+trained,hard shadows,0.25,0.6541172963179576
+trained,hard shadows,0.1,0.5420962840974376
+trained,hard shadows,0.05,0.5420036130017528
+trained,reflection,1.0,0.996960101567294
+trained,reflection,0.5,0.9981742037070456
+trained,reflection,0.25,0.9938741701084393
+trained,reflection,0.1,0.9656349780015155
+trained,reflection,0.05,0.8386420800156706
+trained,low light,1.0,0.9944839924006815
+trained,low light,0.5,0.9994640085948714
+trained,low light,0.25,0.9979839937470647
+trained,low light,0.1,0.9943764550752491
+trained,low light,0.05,0.9790849221085469
+trained,unseen combined,1.0,0.8066071188507504
+trained,unseen combined,0.5,0.7658596478521438
+trained,unseen combined,0.25,0.8076295141834007
+trained,unseen combined,0.1,0.7542799664883266
+trained,unseen combined,0.05,0.58425624352894
+"fused: SIFT, released",clean,1.0,1.0
+"fused: SIFT, released",clean,0.5,0.9999333313579368
+"fused: SIFT, released",clean,0.25,0.9999115467640017
+"fused: SIFT, released",clean,0.1,0.9997754529122411
+"fused: SIFT, released",clean,0.05,0.9949420214800377
+"fused: SIFT, released",lighting,1.0,0.9964208175746316
+"fused: SIFT, released",lighting,0.5,0.9913917338282703
+"fused: SIFT, released",lighting,0.25,0.9857551725301984
+"fused: SIFT, released",lighting,0.1,0.9526748599961528
+"fused: SIFT, released",lighting,0.05,0.8747617655874595
+"fused: SIFT, released",combined,1.0,0.9829849171101455
+"fused: SIFT, released",combined,0.5,0.9688529570875482
+"fused: SIFT, released",combined,0.25,0.969600963064786
+"fused: SIFT, released",combined,0.1,0.8969512202635991
+"fused: SIFT, released",combined,0.05,0.8205215531202389
+"fused: SIFT, released",tone,1.0,0.9994953335628131
+"fused: SIFT, released",tone,0.5,0.9999346405228757
+"fused: SIFT, released",tone,0.25,0.9969747803744977
+"fused: SIFT, released",tone,0.1,0.9930163595374946
+"fused: SIFT, released",tone,0.05,0.9681148434363352
+"fused: SIFT, released",spotlight,1.0,0.9921079484456408
+"fused: SIFT, released",spotlight,0.5,0.9891452406360906
+"fused: SIFT, released",spotlight,0.25,0.9840283500201027
+"fused: SIFT, released",spotlight,0.1,0.952009900966645
+"fused: SIFT, released",spotlight,0.05,0.8570613576838084
+"fused: SIFT, released",hard shadows,1.0,0.9546819029569397
+"fused: SIFT, released",hard shadows,0.5,0.9597426631263415
+"fused: SIFT, released",hard shadows,0.25,0.9332094224536349
+"fused: SIFT, released",hard shadows,0.1,0.7729560774436709
+"fused: SIFT, released",hard shadows,0.05,0.6407600726834186
+"fused: SIFT, released",reflection,1.0,0.9991473375432292
+"fused: SIFT, released",reflection,0.5,0.9989901820598983
+"fused: SIFT, released",reflection,0.25,0.9989810351482826
+"fused: SIFT, released",reflection,0.1,0.9826095072574985
+"fused: SIFT, released",reflection,0.05,0.9281906909647576
+"fused: SIFT, released",low light,1.0,0.9971489012936381
+"fused: SIFT, released",low light,0.5,0.9972931746830898
+"fused: SIFT, released",low light,0.25,0.9973837670546291
+"fused: SIFT, released",low light,0.1,0.9904885503318512
+"fused: SIFT, released",low light,0.05,0.9748383630807279
+"fused: SIFT, released",unseen combined,1.0,0.8744722268936163
+"fused: SIFT, released",unseen combined,0.5,0.7986049250313263
+"fused: SIFT, released",unseen combined,0.25,0.8299827292812001
+"fused: SIFT, released",unseen combined,0.1,0.7722158223381554
+"fused: SIFT, released",unseen combined,0.05,0.624893094139427
+"fused: SIFT, trained",clean,1.0,1.0
+"fused: SIFT, trained",clean,0.5,1.0
+"fused: SIFT, trained",clean,0.25,1.0
+"fused: SIFT, trained",clean,0.1,1.0
+"fused: SIFT, trained",clean,0.05,0.9976731030359657
+"fused: SIFT, trained",lighting,1.0,1.0
+"fused: SIFT, trained",lighting,0.5,0.9999779249448124
+"fused: SIFT, trained",lighting,0.25,0.9997341570882509
+"fused: SIFT, trained",lighting,0.1,0.996044645570068
+"fused: SIFT, trained",lighting,0.05,0.9690142911135093
+"fused: SIFT, trained",combined,1.0,0.9996052151727511
+"fused: SIFT, trained",combined,0.5,0.9990874479106794
+"fused: SIFT, trained",combined,0.25,0.9979910871012082
+"fused: SIFT, trained",combined,0.1,0.9823646959055886
+"fused: SIFT, trained",combined,0.05,0.9438779218250795
+"fused: SIFT, trained",tone,1.0,0.99442941676289
+"fused: SIFT, trained",tone,0.5,0.9986678146914347
+"fused: SIFT, trained",tone,0.25,0.9978976980007069
+"fused: SIFT, trained",tone,0.1,0.9896361444959358
+"fused: SIFT, trained",tone,0.05,0.9535295602830489
+"fused: SIFT, trained",spotlight,1.0,1.0
+"fused: SIFT, trained",spotlight,0.5,0.9998513800424628
+"fused: SIFT, trained",spotlight,0.25,1.0
+"fused: SIFT, trained",spotlight,0.1,0.9976515085802511
+"fused: SIFT, trained",spotlight,0.05,0.9738662459660667
+"fused: SIFT, trained",hard shadows,1.0,0.8171490660855236
+"fused: SIFT, trained",hard shadows,0.5,0.8408875990718475
+"fused: SIFT, trained",hard shadows,0.25,0.7748066802768812
+"fused: SIFT, trained",hard shadows,0.1,0.6168960175869433
+"fused: SIFT, trained",hard shadows,0.05,0.5958938490103689
+"fused: SIFT, trained",reflection,1.0,0.9998675244134778
+"fused: SIFT, trained",reflection,0.5,0.9992210439199772
+"fused: SIFT, trained",reflection,0.25,0.998696576969744
+"fused: SIFT, trained",reflection,0.1,0.9795450047129548
+"fused: SIFT, trained",reflection,0.05,0.9010923699220135
+"fused: SIFT, trained",low light,1.0,0.9975518644539826
+"fused: SIFT, trained",low light,0.5,0.9995685682196662
+"fused: SIFT, trained",low light,0.25,0.9992384004715826
+"fused: SIFT, trained",low light,0.1,0.9951606763689196
+"fused: SIFT, trained",low light,0.05,0.9870550364038149
+"fused: SIFT, trained",unseen combined,1.0,0.8570500801722778
+"fused: SIFT, trained",unseen combined,0.5,0.7937010666229045
+"fused: SIFT, trained",unseen combined,0.25,0.8348195769311004
+"fused: SIFT, trained",unseen combined,0.1,0.7953133843980926
+"fused: SIFT, trained",unseen combined,0.05,0.6400954130526564
+"either: SIFT, released",clean,1.0,0.9965122713382237
+"either: SIFT, released",clean,0.5,0.9965330458820763
+"either: SIFT, released",clean,0.25,0.9999779249448124
+"either: SIFT, released",clean,0.1,0.9999118430734674
+"either: SIFT, released",clean,0.05,0.9804901731803075
+"either: SIFT, released",lighting,1.0,0.9922883109860295
+"either: SIFT, released",lighting,0.5,0.9905818951392431
+"either: SIFT, released",lighting,0.25,0.9922736911900455
+"either: SIFT, released",lighting,0.1,0.9615034267995768
+"either: SIFT, released",lighting,0.05,0.880404997494433
+"either: SIFT, released",combined,1.0,0.981262755736142
+"either: SIFT, released",combined,0.5,0.971086504870194
+"either: SIFT, released",combined,0.25,0.9696397883796638
+"either: SIFT, released",combined,0.1,0.9001354430638229
+"either: SIFT, released",combined,0.05,0.8141811201111206
+"either: SIFT, released",tone,1.0,0.9993717259483925
+"either: SIFT, released",tone,0.5,0.996416677912803
+"either: SIFT, released",tone,0.25,0.9987184494715775
+"either: SIFT, released",tone,0.1,0.9919554498711683
+"either: SIFT, released",tone,0.05,0.9596844623212599
+"either: SIFT, released",spotlight,1.0,0.9932242933130375
+"either: SIFT, released",spotlight,0.5,0.9898917565954299
+"either: SIFT, released",spotlight,0.25,0.9885762803410723
+"either: SIFT, released",spotlight,0.1,0.9563078459420626
+"either: SIFT, released",spotlight,0.05,0.8569948381836477
+"either: SIFT, released",hard shadows,1.0,0.9803990658346544
+"either: SIFT, released",hard shadows,0.5,0.9807064191766817
+"either: SIFT, released",hard shadows,0.25,0.9829049554922092
+"either: SIFT, released",hard shadows,0.1,0.874562759722881
+"either: SIFT, released",hard shadows,0.05,0.7058504967637338
+"either: SIFT, released",reflection,1.0,0.9994177916702709
+"either: SIFT, released",reflection,0.5,0.9958982634653553
+"either: SIFT, released",reflection,0.25,0.999262326347811
+"either: SIFT, released",reflection,0.1,0.9889504594308852
+"either: SIFT, released",reflection,0.05,0.9356533303356491
+"either: SIFT, released",low light,1.0,0.9958341958043296
+"either: SIFT, released",low light,0.5,0.9940616641301124
+"either: SIFT, released",low light,0.25,0.9972477971970322
+"either: SIFT, released",low light,0.1,0.9917260464358446
+"either: SIFT, released",low light,0.05,0.9656740159334054
+"either: SIFT, released",unseen combined,1.0,0.8859798564949839
+"either: SIFT, released",unseen combined,0.5,0.8059665723734468
+"either: SIFT, released",unseen combined,0.25,0.8374825404234221
+"either: SIFT, released",unseen combined,0.1,0.7894161276392121
+"either: SIFT, released",unseen combined,0.05,0.6456734924458114
+"either: SIFT, trained",clean,1.0,0.9965780863455254
+"either: SIFT, trained",clean,0.5,0.9966668138337011
+"either: SIFT, trained",clean,0.25,1.0
+"either: SIFT, trained",clean,0.1,0.9999779249448124
+"either: SIFT, trained",clean,0.05,0.9882503635956973
+"either: SIFT, trained",lighting,1.0,0.9961711010751884
+"either: SIFT, trained",lighting,0.5,0.9962573971059951
+"either: SIFT, trained",lighting,0.25,0.9994012100029175
+"either: SIFT, trained",lighting,0.1,0.9925441882019506
+"either: SIFT, trained",lighting,0.05,0.9604043309380138
+"either: SIFT, trained",combined,1.0,0.9993862148837171
+"either: SIFT, trained",combined,0.5,0.9983452174596767
+"either: SIFT, trained",combined,0.25,0.9973931142293142
+"either: SIFT, trained",combined,0.1,0.9817995812670337
+"either: SIFT, trained",combined,0.05,0.9384306064669569
+"either: SIFT, trained",tone,1.0,0.9993111006951066
+"either: SIFT, trained",tone,0.5,0.9964423262900837
+"either: SIFT, trained",tone,0.25,0.9993479144894809
+"either: SIFT, trained",tone,0.1,0.9866889843089428
+"either: SIFT, trained",tone,0.05,0.9481830167952277
+"either: SIFT, trained",spotlight,1.0,0.9997564187984942
+"either: SIFT, trained",spotlight,0.5,0.9997626383206085
+"either: SIFT, trained",spotlight,0.25,0.9999333313579368
+"either: SIFT, trained",spotlight,0.1,0.9953770270695362
+"either: SIFT, trained",spotlight,0.05,0.9602528158174717
+"either: SIFT, trained",hard shadows,1.0,0.9806123390699797
+"either: SIFT, trained",hard shadows,0.5,0.9807863773731139
+"either: SIFT, trained",hard shadows,0.25,0.9803667540563448
+"either: SIFT, trained",hard shadows,0.1,0.8735753452682389
+"either: SIFT, trained",hard shadows,0.05,0.7033377850759648
+"either: SIFT, trained",reflection,1.0,0.9994185983256765
+"either: SIFT, trained",reflection,0.5,0.99534302185935
+"either: SIFT, trained",reflection,0.25,0.9988067258638336
+"either: SIFT, trained",reflection,0.1,0.9774383738078718
+"either: SIFT, trained",reflection,0.05,0.9124833692813112
+"either: SIFT, trained",low light,1.0,0.996089744775041
+"either: SIFT, trained",low light,0.5,0.9952951902265077
+"either: SIFT, trained",low light,0.25,0.9951437156105833
+"either: SIFT, trained",low light,0.1,0.993636053666695
+"either: SIFT, trained",low light,0.05,0.9771443457786295
+"either: SIFT, trained",unseen combined,1.0,0.8927069635105142
+"either: SIFT, trained",unseen combined,0.5,0.8197028613699991
+"either: SIFT, trained",unseen combined,0.25,0.8574467528293533
+"either: SIFT, trained",unseen combined,0.1,0.8378139607629347
+"either: SIFT, trained",unseen combined,0.05,0.6912648546130861

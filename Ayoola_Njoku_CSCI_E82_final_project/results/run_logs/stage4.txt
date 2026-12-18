@@ -1,0 +1,158 @@
+device: cuda | torch 2.11.0+cu130
+split: earlier output not found, rebuilding from the same seed
+81,444 images under /kaggle/input
+split
+train              70444
+distractor          9000
+negative_source     1000
+query_source        1000
+18,000 queries from 600 artworks (300 in the collection, 300 outside)
+  collection: 48/10,000 (8s)
+  collection: 1,968/10,000 (32s)
+  collection: 3,888/10,000 (63s)
+  collection: 5,808/10,000 (92s)
+  collection: 7,728/10,000 (122s)
+  collection: 9,648/10,000 (151s)
+  outside: 48/300 (3s)
+usable source artworks: 300 inside, 297 outside
+62,730 pairs: 9,000 true, 53,730 false
+  source artworks: 1/597 (38s)
+  source artworks: 51/597 (369s)
+  source artworks: 101/597 (694s)
+  source artworks: 151/597 (1047s)
+  source artworks: 201/597 (1380s)
+  source artworks: 251/597 (1698s)
+  source artworks: 301/597 (2047s)
+  source artworks: 351/597 (2367s)
+  source artworks: 401/597 (2692s)
+  source artworks: 451/597 (2998s)
+  source artworks: 501/597 (3304s)
+  source artworks: 551/597 (3612s)
+each crop size and condition: 300 true pairs and 1791 false pairs
+
+average precision, averaged over crop sizes
+condition                clean  lighting  perspective   blur  combined  flipped
+method                                                                         
+SSCD global              0.841     0.753        0.842  0.831     0.722    0.841
+SSCD regions             0.987     0.932        0.984  0.986     0.913    0.986
+SSCD local               0.946     0.872        0.940  0.956     0.837    0.949
+SSCD local, multi-scale  0.991     0.917        0.988  0.995     0.873    0.994
+SIFT                     0.953     0.925        0.949  0.925     0.847    0.491
+SIFT, mirror check       0.952     0.922        0.947  0.923     0.842    0.952
+
+recall at 1% false positives, averaged over crop sizes
+condition                clean  lighting  perspective   blur  combined  flipped
+method                                                                         
+SSCD global              0.737     0.632        0.735  0.725     0.601    0.739
+SSCD regions             0.959     0.843        0.951  0.954     0.815    0.957
+SSCD local               0.825     0.736        0.831  0.879     0.680    0.846
+SSCD local, multi-scale  0.998     0.800        0.982  0.993     0.714    0.997
+SIFT                     0.933     0.893        0.925  0.892     0.780    0.275
+SIFT, mirror check       0.932     0.888        0.925  0.893     0.780    0.932
+
+location (IoU) for true pairs, averaged over crop sizes
+condition                clean  lighting  perspective   blur  combined  flipped
+method                                                                         
+SSCD regions             0.617     0.583        0.616  0.612     0.550    0.616
+SSCD local               0.900     0.825        0.807  0.890     0.735    0.851
+SSCD local, multi-scale  0.905     0.837        0.815  0.892     0.745    0.853
+SIFT                     0.950     0.917        0.881  0.910     0.772    0.516
+SIFT, mirror check       0.950     0.918        0.881  0.910     0.773    0.950
+
+one threshold for everything (all crop sizes and conditions pooled)
+                            AP  recall at 1% FP
+method                                         
+SSCD global              0.791            0.613
+SSCD regions             0.958            0.887
+SSCD local               0.925            0.793
+SSCD local, multi-scale  0.941            0.833
+SIFT                     0.857            0.788
+SIFT, mirror check       0.918            0.882
+
+average precision by crop size, clean queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              1.000  1.000  0.992  0.843  0.371
+SSCD regions             1.000  1.000  1.000  0.998  0.938
+SSCD local               1.000  1.000  1.000  0.997  0.732
+SSCD local, multi-scale  1.000  1.000  1.000  1.000  0.955
+SIFT                     0.996  0.987  0.983  0.937  0.861
+SIFT, mirror check       0.995  0.987  0.983  0.935  0.857
+
+average precision by crop size, lighting queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              0.998  0.995  0.938  0.619  0.215
+SSCD regions             0.997  0.997  0.990  0.952  0.723
+SSCD local               0.990  0.992  0.978  0.877  0.522
+SSCD local, multi-scale  0.988  0.991  0.972  0.902  0.733
+SIFT                     0.982  0.975  0.959  0.910  0.798
+SIFT, mirror check       0.981  0.973  0.958  0.907  0.791
+
+average precision by crop size, perspective queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              1.000  1.000  0.995  0.845  0.367
+SSCD regions             1.000  1.000  1.000  0.999  0.921
+SSCD local               1.000  1.000  1.000  0.997  0.704
+SSCD local, multi-scale  1.000  1.000  1.000  0.999  0.939
+SIFT                     0.986  0.981  0.982  0.936  0.858
+SIFT, mirror check       0.986  0.980  0.982  0.934  0.854
+
+average precision by crop size, blur queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              1.000  1.000  0.991  0.825  0.341
+SSCD regions             1.000  1.000  1.000  0.994  0.937
+SSCD local               0.999  1.000  1.000  0.993  0.789
+SSCD local, multi-scale  0.998  1.000  1.000  0.996  0.979
+SIFT                     0.977  0.953  0.955  0.894  0.847
+SIFT, mirror check       0.977  0.951  0.954  0.891  0.843
+
+average precision by crop size, combined queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              0.996  0.980  0.934  0.531  0.171
+SSCD regions             0.989  0.988  0.982  0.912  0.697
+SSCD local               0.968  0.968  0.966  0.810  0.475
+SSCD local, multi-scale  0.959  0.960  0.957  0.821  0.666
+SIFT                     0.952  0.909  0.856  0.799  0.719
+SIFT, mirror check       0.948  0.906  0.850  0.793  0.711
+
+average precision by crop size, flipped queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD global              1.000  1.000  0.992  0.841  0.370
+SSCD regions             1.000  1.000  1.000  0.997  0.934
+SSCD local               1.000  1.000  1.000  0.997  0.751
+SSCD local, multi-scale  1.000  1.000  1.000  1.000  0.971
+SIFT                     0.712  0.619  0.643  0.301  0.179
+SIFT, mirror check       0.995  0.987  0.983  0.936  0.857
+
+location (IoU) by crop size, clean queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD regions             0.998  0.642  0.613  0.461  0.371
+SSCD local               0.971  0.959  0.934  0.895  0.741
+SSCD local, multi-scale  0.971  0.959  0.934  0.877  0.782
+SIFT                     0.999  0.989  0.979  0.934  0.846
+SIFT, mirror check       0.999  0.990  0.979  0.934  0.846
+
+location (IoU) by crop size, combined queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD regions             0.841  0.580  0.542  0.441  0.345
+SSCD local               0.851  0.817  0.797  0.724  0.484
+SSCD local, multi-scale  0.850  0.821  0.789  0.705  0.558
+SIFT                     0.914  0.834  0.773  0.712  0.629
+SIFT, mirror check       0.914  0.834  0.774  0.713  0.629
+
+location (IoU) by crop size, flipped queries
+                          100%    50%    25%    10%     5%
+method                                                    
+SSCD regions             0.995  0.641  0.612  0.459  0.372
+SSCD local               0.945  0.902  0.881  0.834  0.692
+SSCD local, multi-scale  0.945  0.902  0.880  0.811  0.726
+SIFT                     0.883  0.740  0.660  0.246  0.053
+SIFT, mirror check       0.999  0.990  0.979  0.934  0.846
+

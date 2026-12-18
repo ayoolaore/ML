@@ -1,0 +1,294 @@
+device: cuda | torch 2.11.0+cu130
+split: Stage 1 output not found, rebuilding from the same seed
+81,444 images under /kaggle/input
+split
+train              70444
+distractor          9000
+negative_source     1000
+query_source        1000
+16,000 queries
+frac
+0.01     138.0
+0.02     195.0
+0.05     309.0
+0.10     437.0
+0.25     691.0
+0.50     977.0
+0.75    1197.0
+1.00    1382.0
+indexes: ['1 descriptor, reference 320', '30 regions, reference 320', '30 regions, reference 640', '79 regions, reference 640']
+one training step ran. loss 0.82 {'match': 0.82, 'keep': 0.0, 'crop_region_sim': 0.437, 'crop_decoy_sim': 0.097}
+peak GPU memory: 5.6 GB (lower TRAIN_BATCH if this is close to the limit)
+  sscd_ref: 48/10,000 (8s)
+  sscd_ref: 1,968/10,000 (79s)
+  sscd_ref: 3,888/10,000 (149s)
+  sscd_ref: 5,808/10,000 (219s)
+  sscd_ref: 7,728/10,000 (290s)
+  sscd_ref: 9,648/10,000 (361s)
+  sscd_queries: 3/2,000 source images (1s)
+  sscd_queries: 243/2,000 source images (28s)
+  sscd_queries: 483/2,000 source images (54s)
+  sscd_queries: 723/2,000 source images (81s)
+  sscd_queries: 963/2,000 source images (108s)
+  sscd_queries: 1,203/2,000 source images (134s)
+  sscd_queries: 1,443/2,000 source images (161s)
+  sscd_queries: 1,683/2,000 source images (187s)
+  sscd_queries: 1,923/2,000 source images (213s)
+  sscd_neg_full: 48/1,000 (2s)
+duplicates: 7 of 1000 query sources have one in the reference set; dropped 12 negative sources and 0 unreadable query sources
+recall@1, clean queries
+                                   100%  75%  50%    25%    10%     5%     2%     1%
+index                       model                                                   
+1 descriptor, reference 320 SSCD    1.0  1.0  1.0  0.996  0.901  0.492  0.101  0.019
+30 regions, reference 320   SSCD    1.0  1.0  1.0  0.999  0.976  0.744  0.138  0.016
+30 regions, reference 640   SSCD    1.0  1.0  1.0  1.000  0.998  0.959  0.563  0.106
+79 regions, reference 640   SSCD    1.0  1.0  1.0  1.000  0.999  0.962  0.629  0.129
+
+uAP, clean queries
+                                   100%  75%  50%    25%    10%     5%     2%     1%
+index                       model                                                   
+1 descriptor, reference 320 SSCD    1.0  1.0  1.0  0.995  0.830  0.271  0.011  0.000
+30 regions, reference 320   SSCD    1.0  1.0  1.0  0.999  0.957  0.547  0.013  0.000
+30 regions, reference 640   SSCD    1.0  1.0  1.0  1.000  0.997  0.936  0.265  0.007
+79 regions, reference 640   SSCD    1.0  1.0  1.0  1.000  0.998  0.941  0.355  0.011
+
+recall@1, lighting queries
+                                    100%    75%    50%    25%    10%     5%     2%     1%
+index                       model                                                        
+1 descriptor, reference 320 SSCD   1.000  0.998  0.999  0.974  0.623  0.231  0.034  0.011
+30 regions, reference 320   SSCD   1.000  0.997  0.997  0.978  0.766  0.340  0.034  0.006
+30 regions, reference 640   SSCD   1.000  0.997  0.996  0.992  0.952  0.766  0.255  0.036
+79 regions, reference 640   SSCD   0.998  0.996  0.995  0.990  0.938  0.755  0.301  0.035
+
+uAP, lighting queries
+                                    100%    75%    50%    25%    10%     5%     2%     1%
+index                       model                                                        
+1 descriptor, reference 320 SSCD   0.999  0.997  0.997  0.956  0.475  0.075  0.001  0.000
+30 regions, reference 320   SSCD   0.999  0.996  0.996  0.970  0.655  0.132  0.001  0.000
+30 regions, reference 640   SSCD   0.999  0.996  0.995  0.991  0.932  0.675  0.070  0.001
+79 regions, reference 640   SSCD   0.997  0.995  0.994  0.988  0.915  0.650  0.091  0.001
+
+trained: training 24.3M parameters for 3000 steps on 70,444 artworks (lighting effects off)
+  step    50/3000  match 0.431  keep 0.001  crop_region_sim 0.556  crop_decoy_sim 0.183  (67s)
+  step   100/3000  match 0.321  keep 0.009  crop_region_sim 0.573  crop_decoy_sim 0.195  (128s)
+  step   150/3000  match 0.217  keep 0.024  crop_region_sim 0.593  crop_decoy_sim 0.220  (190s)
+  step   200/3000  match 0.157  keep 0.032  crop_region_sim 0.615  crop_decoy_sim 0.231  (249s)
+  step   250/3000  match 0.136  keep 0.035  crop_region_sim 0.624  crop_decoy_sim 0.237  (311s)
+  step   300/3000  match 0.112  keep 0.035  crop_region_sim 0.628  crop_decoy_sim 0.239  (370s)
+  step   350/3000  match 0.109  keep 0.034  crop_region_sim 0.637  crop_decoy_sim 0.243  (429s)
+  step   400/3000  match 0.101  keep 0.035  crop_region_sim 0.629  crop_decoy_sim 0.245  (486s)
+  step   450/3000  match 0.089  keep 0.034  crop_region_sim 0.640  crop_decoy_sim 0.253  (545s)
+  step   500/3000  match 0.096  keep 0.033  crop_region_sim 0.628  crop_decoy_sim 0.245  (601s)
+  step   550/3000  match 0.082  keep 0.034  crop_region_sim 0.644  crop_decoy_sim 0.246  (657s)
+  step   600/3000  match 0.080  keep 0.033  crop_region_sim 0.643  crop_decoy_sim 0.247  (715s)
+  step   650/3000  match 0.070  keep 0.031  crop_region_sim 0.643  crop_decoy_sim 0.245  (770s)
+  step   700/3000  match 0.080  keep 0.031  crop_region_sim 0.645  crop_decoy_sim 0.250  (825s)
+  step   750/3000  match 0.075  keep 0.031  crop_region_sim 0.643  crop_decoy_sim 0.247  (880s)
+  step   800/3000  match 0.071  keep 0.030  crop_region_sim 0.643  crop_decoy_sim 0.244  (934s)
+  step   850/3000  match 0.062  keep 0.030  crop_region_sim 0.649  crop_decoy_sim 0.250  (987s)
+  step   900/3000  match 0.074  keep 0.030  crop_region_sim 0.637  crop_decoy_sim 0.253  (1041s)
+  step   950/3000  match 0.069  keep 0.030  crop_region_sim 0.639  crop_decoy_sim 0.241  (1093s)
+  step  1000/3000  match 0.067  keep 0.030  crop_region_sim 0.649  crop_decoy_sim 0.256  (1146s)
+  step  1050/3000  match 0.065  keep 0.029  crop_region_sim 0.647  crop_decoy_sim 0.249  (1199s)
+  step  1100/3000  match 0.064  keep 0.029  crop_region_sim 0.648  crop_decoy_sim 0.248  (1251s)
+  step  1150/3000  match 0.065  keep 0.028  crop_region_sim 0.645  crop_decoy_sim 0.249  (1303s)
+  step  1200/3000  match 0.062  keep 0.029  crop_region_sim 0.643  crop_decoy_sim 0.249  (1354s)
+  step  1250/3000  match 0.061  keep 0.028  crop_region_sim 0.646  crop_decoy_sim 0.258  (1404s)
+  step  1300/3000  match 0.063  keep 0.028  crop_region_sim 0.649  crop_decoy_sim 0.246  (1455s)
+  step  1350/3000  match 0.064  keep 0.028  crop_region_sim 0.651  crop_decoy_sim 0.254  (1505s)
+  step  1400/3000  match 0.059  keep 0.028  crop_region_sim 0.649  crop_decoy_sim 0.248  (1555s)
+  step  1450/3000  match 0.065  keep 0.028  crop_region_sim 0.644  crop_decoy_sim 0.252  (1605s)
+  step  1500/3000  match 0.059  keep 0.029  crop_region_sim 0.655  crop_decoy_sim 0.246  (1654s)
+  step  1550/3000  match 0.058  keep 0.027  crop_region_sim 0.655  crop_decoy_sim 0.247  (1703s)
+  step  1600/3000  match 0.056  keep 0.027  crop_region_sim 0.648  crop_decoy_sim 0.251  (1752s)
+  step  1650/3000  match 0.063  keep 0.027  crop_region_sim 0.649  crop_decoy_sim 0.246  (1803s)
+  step  1700/3000  match 0.055  keep 0.027  crop_region_sim 0.654  crop_decoy_sim 0.248  (1851s)
+  step  1750/3000  match 0.053  keep 0.027  crop_region_sim 0.653  crop_decoy_sim 0.248  (1898s)
+  step  1800/3000  match 0.054  keep 0.027  crop_region_sim 0.652  crop_decoy_sim 0.246  (1946s)
+  step  1850/3000  match 0.055  keep 0.026  crop_region_sim 0.654  crop_decoy_sim 0.254  (1995s)
+  step  1900/3000  match 0.056  keep 0.025  crop_region_sim 0.651  crop_decoy_sim 0.251  (2043s)
+  step  1950/3000  match 0.059  keep 0.026  crop_region_sim 0.655  crop_decoy_sim 0.252  (2090s)
+  step  2000/3000  match 0.047  keep 0.025  crop_region_sim 0.656  crop_decoy_sim 0.248  (2137s)
+  step  2050/3000  match 0.054  keep 0.025  crop_region_sim 0.648  crop_decoy_sim 0.251  (2183s)
+  step  2100/3000  match 0.058  keep 0.026  crop_region_sim 0.652  crop_decoy_sim 0.246  (2231s)
+  step  2150/3000  match 0.061  keep 0.025  crop_region_sim 0.648  crop_decoy_sim 0.249  (2275s)
+  step  2200/3000  match 0.057  keep 0.025  crop_region_sim 0.655  crop_decoy_sim 0.249  (2320s)
+  step  2250/3000  match 0.049  keep 0.026  crop_region_sim 0.653  crop_decoy_sim 0.255  (2366s)
+  step  2300/3000  match 0.060  keep 0.025  crop_region_sim 0.647  crop_decoy_sim 0.244  (2412s)
+  step  2350/3000  match 0.056  keep 0.026  crop_region_sim 0.652  crop_decoy_sim 0.248  (2457s)
+  step  2400/3000  match 0.053  keep 0.025  crop_region_sim 0.652  crop_decoy_sim 0.251  (2504s)
+  step  2450/3000  match 0.057  keep 0.025  crop_region_sim 0.645  crop_decoy_sim 0.246  (2549s)
+  step  2500/3000  match 0.051  keep 0.025  crop_region_sim 0.655  crop_decoy_sim 0.251  (2594s)
+  step  2550/3000  match 0.053  keep 0.025  crop_region_sim 0.656  crop_decoy_sim 0.258  (2639s)
+  step  2600/3000  match 0.055  keep 0.025  crop_region_sim 0.647  crop_decoy_sim 0.250  (2685s)
+  step  2650/3000  match 0.053  keep 0.025  crop_region_sim 0.658  crop_decoy_sim 0.248  (2730s)
+  step  2700/3000  match 0.050  keep 0.025  crop_region_sim 0.651  crop_decoy_sim 0.248  (2774s)
+  step  2750/3000  match 0.049  keep 0.024  crop_region_sim 0.648  crop_decoy_sim 0.246  (2821s)
+  step  2800/3000  match 0.052  keep 0.025  crop_region_sim 0.654  crop_decoy_sim 0.246  (2866s)
+  step  2850/3000  match 0.049  keep 0.025  crop_region_sim 0.652  crop_decoy_sim 0.250  (2911s)
+  step  2900/3000  match 0.056  keep 0.025  crop_region_sim 0.647  crop_decoy_sim 0.248  (2957s)
+  step  2950/3000  match 0.051  keep 0.025  crop_region_sim 0.653  crop_decoy_sim 0.243  (3002s)
+  step  3000/3000  match 0.060  keep 0.025  crop_region_sim 0.651  crop_decoy_sim 0.252  (3045s)
+  trained_ref: 48/10,000 (7s)
+  trained_ref: 1,968/10,000 (75s)
+  trained_ref: 3,888/10,000 (145s)
+  trained_ref: 5,808/10,000 (217s)
+  trained_ref: 7,728/10,000 (288s)
+  trained_ref: 9,648/10,000 (360s)
+  trained_queries: 3/2,000 source images (1s)
+  trained_queries: 243/2,000 source images (28s)
+  trained_queries: 483/2,000 source images (55s)
+  trained_queries: 723/2,000 source images (82s)
+  trained_queries: 963/2,000 source images (108s)
+  trained_queries: 1,203/2,000 source images (135s)
+  trained_queries: 1,443/2,000 source images (162s)
+  trained_queries: 1,683/2,000 source images (189s)
+  trained_queries: 1,923/2,000 source images (215s)
+trained + lighting: training 24.3M parameters for 3000 steps on 70,444 artworks (lighting effects on)
+  step    50/3000  match 0.780  keep 0.001  crop_region_sim 0.439  crop_decoy_sim 0.139  (49s)
+  step   100/3000  match 0.667  keep 0.011  crop_region_sim 0.449  crop_decoy_sim 0.148  (93s)
+  step   150/3000  match 0.471  keep 0.034  crop_region_sim 0.487  crop_decoy_sim 0.174  (136s)
+  step   200/3000  match 0.375  keep 0.050  crop_region_sim 0.513  crop_decoy_sim 0.189  (181s)
+  step   250/3000  match 0.333  keep 0.059  crop_region_sim 0.524  crop_decoy_sim 0.204  (226s)
+  step   300/3000  match 0.271  keep 0.062  crop_region_sim 0.535  crop_decoy_sim 0.217  (270s)
+  step   350/3000  match 0.240  keep 0.063  crop_region_sim 0.549  crop_decoy_sim 0.221  (314s)
+  step   400/3000  match 0.212  keep 0.064  crop_region_sim 0.559  crop_decoy_sim 0.231  (359s)
+  step   450/3000  match 0.219  keep 0.063  crop_region_sim 0.557  crop_decoy_sim 0.224  (404s)
+  step   500/3000  match 0.193  keep 0.061  crop_region_sim 0.565  crop_decoy_sim 0.229  (449s)
+  step   550/3000  match 0.186  keep 0.061  crop_region_sim 0.569  crop_decoy_sim 0.230  (494s)
+  step   600/3000  match 0.180  keep 0.063  crop_region_sim 0.567  crop_decoy_sim 0.237  (538s)
+  step   650/3000  match 0.165  keep 0.059  crop_region_sim 0.569  crop_decoy_sim 0.234  (583s)
+  step   700/3000  match 0.172  keep 0.059  crop_region_sim 0.570  crop_decoy_sim 0.233  (628s)
+  step   750/3000  match 0.165  keep 0.061  crop_region_sim 0.578  crop_decoy_sim 0.241  (673s)
+  step   800/3000  match 0.161  keep 0.060  crop_region_sim 0.568  crop_decoy_sim 0.238  (717s)
+  step   850/3000  match 0.169  keep 0.059  crop_region_sim 0.576  crop_decoy_sim 0.234  (762s)
+  step   900/3000  match 0.157  keep 0.060  crop_region_sim 0.577  crop_decoy_sim 0.243  (806s)
+  step   950/3000  match 0.143  keep 0.058  crop_region_sim 0.581  crop_decoy_sim 0.239  (851s)
+  step  1000/3000  match 0.136  keep 0.060  crop_region_sim 0.586  crop_decoy_sim 0.245  (896s)
+  step  1050/3000  match 0.145  keep 0.057  crop_region_sim 0.577  crop_decoy_sim 0.239  (940s)
+  step  1100/3000  match 0.130  keep 0.057  crop_region_sim 0.589  crop_decoy_sim 0.240  (984s)
+  step  1150/3000  match 0.139  keep 0.056  crop_region_sim 0.583  crop_decoy_sim 0.235  (1029s)
+  step  1200/3000  match 0.130  keep 0.056  crop_region_sim 0.586  crop_decoy_sim 0.239  (1074s)
+  step  1250/3000  match 0.124  keep 0.056  crop_region_sim 0.584  crop_decoy_sim 0.241  (1119s)
+  step  1300/3000  match 0.134  keep 0.056  crop_region_sim 0.580  crop_decoy_sim 0.245  (1164s)
+  step  1350/3000  match 0.119  keep 0.055  crop_region_sim 0.592  crop_decoy_sim 0.248  (1209s)
+  step  1400/3000  match 0.127  keep 0.054  crop_region_sim 0.585  crop_decoy_sim 0.240  (1254s)
+  step  1450/3000  match 0.128  keep 0.055  crop_region_sim 0.584  crop_decoy_sim 0.244  (1298s)
+  step  1500/3000  match 0.133  keep 0.055  crop_region_sim 0.578  crop_decoy_sim 0.239  (1343s)
+  step  1550/3000  match 0.123  keep 0.054  crop_region_sim 0.593  crop_decoy_sim 0.244  (1389s)
+  step  1600/3000  match 0.123  keep 0.053  crop_region_sim 0.588  crop_decoy_sim 0.242  (1434s)
+  step  1650/3000  match 0.128  keep 0.053  crop_region_sim 0.589  crop_decoy_sim 0.243  (1478s)
+  step  1700/3000  match 0.129  keep 0.053  crop_region_sim 0.583  crop_decoy_sim 0.248  (1522s)
+  step  1750/3000  match 0.123  keep 0.053  crop_region_sim 0.591  crop_decoy_sim 0.240  (1567s)
+  step  1800/3000  match 0.117  keep 0.053  crop_region_sim 0.590  crop_decoy_sim 0.245  (1612s)
+  step  1850/3000  match 0.127  keep 0.053  crop_region_sim 0.587  crop_decoy_sim 0.245  (1656s)
+  step  1900/3000  match 0.115  keep 0.052  crop_region_sim 0.591  crop_decoy_sim 0.242  (1700s)
+  step  1950/3000  match 0.123  keep 0.054  crop_region_sim 0.591  crop_decoy_sim 0.245  (1744s)
+  step  2000/3000  match 0.110  keep 0.052  crop_region_sim 0.597  crop_decoy_sim 0.244  (1788s)
+  step  2050/3000  match 0.109  keep 0.051  crop_region_sim 0.589  crop_decoy_sim 0.238  (1832s)
+  step  2100/3000  match 0.109  keep 0.052  crop_region_sim 0.595  crop_decoy_sim 0.248  (1877s)
+  step  2150/3000  match 0.104  keep 0.051  crop_region_sim 0.590  crop_decoy_sim 0.239  (1921s)
+  step  2200/3000  match 0.123  keep 0.051  crop_region_sim 0.585  crop_decoy_sim 0.247  (1964s)
+  step  2250/3000  match 0.114  keep 0.052  crop_region_sim 0.591  crop_decoy_sim 0.249  (2008s)
+  step  2300/3000  match 0.122  keep 0.051  crop_region_sim 0.588  crop_decoy_sim 0.247  (2053s)
+  step  2350/3000  match 0.121  keep 0.053  crop_region_sim 0.588  crop_decoy_sim 0.251  (2096s)
+  step  2400/3000  match 0.115  keep 0.052  crop_region_sim 0.593  crop_decoy_sim 0.245  (2141s)
+  step  2450/3000  match 0.118  keep 0.052  crop_region_sim 0.591  crop_decoy_sim 0.245  (2185s)
+  step  2500/3000  match 0.114  keep 0.052  crop_region_sim 0.593  crop_decoy_sim 0.246  (2228s)
+  step  2550/3000  match 0.119  keep 0.052  crop_region_sim 0.589  crop_decoy_sim 0.247  (2272s)
+  step  2600/3000  match 0.101  keep 0.051  crop_region_sim 0.589  crop_decoy_sim 0.245  (2317s)
+  step  2650/3000  match 0.106  keep 0.052  crop_region_sim 0.594  crop_decoy_sim 0.246  (2361s)
+  step  2700/3000  match 0.106  keep 0.051  crop_region_sim 0.594  crop_decoy_sim 0.240  (2406s)
+  step  2750/3000  match 0.101  keep 0.050  crop_region_sim 0.593  crop_decoy_sim 0.246  (2450s)
+  step  2800/3000  match 0.107  keep 0.051  crop_region_sim 0.593  crop_decoy_sim 0.245  (2494s)
+  step  2850/3000  match 0.112  keep 0.051  crop_region_sim 0.589  crop_decoy_sim 0.240  (2537s)
+  step  2900/3000  match 0.116  keep 0.051  crop_region_sim 0.592  crop_decoy_sim 0.245  (2580s)
+  step  2950/3000  match 0.112  keep 0.051  crop_region_sim 0.583  crop_decoy_sim 0.237  (2623s)
+  step  3000/3000  match 0.110  keep 0.051  crop_region_sim 0.589  crop_decoy_sim 0.241  (2666s)
+  trained_plus_lighting_ref: 48/10,000 (7s)
+  trained_plus_lighting_ref: 1,968/10,000 (75s)
+  trained_plus_lighting_ref: 3,888/10,000 (143s)
+  trained_plus_lighting_ref: 5,808/10,000 (214s)
+  trained_plus_lighting_ref: 7,728/10,000 (285s)
+  trained_plus_lighting_ref: 9,648/10,000 (357s)
+  trained_plus_lighting_queries: 3/2,000 source images (1s)
+  trained_plus_lighting_queries: 243/2,000 source images (28s)
+  trained_plus_lighting_queries: 483/2,000 source images (55s)
+  trained_plus_lighting_queries: 723/2,000 source images (82s)
+  trained_plus_lighting_queries: 963/2,000 source images (108s)
+  trained_plus_lighting_queries: 1,203/2,000 source images (135s)
+  trained_plus_lighting_queries: 1,443/2,000 source images (162s)
+  trained_plus_lighting_queries: 1,683/2,000 source images (188s)
+  trained_plus_lighting_queries: 1,923/2,000 source images (215s)
+relative change of the weights in each part of the network (0 = frozen)
+        trained  trained + lighting
+stem     0.0000              0.0000
+layer1   0.0000              0.0000
+layer2   0.0003              0.0003
+layer3   0.0002              0.0003
+layer4   0.0005              0.0006
+fc       0.0076              0.0094
+recall@1, clean queries
+                                                100%    75%  50%    25%    10%     5%     2%     1%
+index                       model                                                                  
+1 descriptor, reference 320 SSCD                 1.0  1.000  1.0  0.996  0.901  0.492  0.101  0.019
+                            trained              1.0  1.000  1.0  0.998  0.929  0.667  0.268  0.097
+                            trained + lighting   1.0  1.000  1.0  0.996  0.900  0.595  0.217  0.088
+30 regions, reference 320   SSCD                 1.0  1.000  1.0  0.999  0.976  0.744  0.138  0.016
+                            trained              1.0  1.000  1.0  0.999  0.992  0.908  0.464  0.128
+                            trained + lighting   1.0  1.000  1.0  0.999  0.983  0.871  0.419  0.109
+30 regions, reference 640   SSCD                 1.0  1.000  1.0  1.000  0.998  0.959  0.563  0.106
+                            trained              1.0  1.000  1.0  1.000  0.997  0.957  0.610  0.225
+                            trained + lighting   1.0  0.999  1.0  1.000  0.999  0.936  0.540  0.187
+79 regions, reference 640   SSCD                 1.0  1.000  1.0  1.000  0.999  0.962  0.629  0.129
+                            trained              1.0  1.000  1.0  1.000  0.998  0.978  0.713  0.360
+                            trained + lighting   1.0  1.000  1.0  1.000  0.998  0.967  0.644  0.301
+
+uAP, clean queries
+                                                100%    75%  50%    25%    10%     5%     2%     1%
+index                       model                                                                  
+1 descriptor, reference 320 SSCD                 1.0  1.000  1.0  0.995  0.830  0.271  0.011  0.000
+                            trained              1.0  1.000  1.0  0.996  0.839  0.398  0.058  0.007
+                            trained + lighting   1.0  1.000  1.0  0.993  0.756  0.288  0.032  0.004
+30 regions, reference 320   SSCD                 1.0  1.000  1.0  0.999  0.957  0.547  0.013  0.000
+                            trained              1.0  1.000  1.0  0.999  0.944  0.681  0.117  0.008
+                            trained + lighting   1.0  1.000  1.0  0.998  0.900  0.566  0.086  0.005
+30 regions, reference 640   SSCD                 1.0  1.000  1.0  1.000  0.997  0.936  0.265  0.007
+                            trained              1.0  1.000  1.0  1.000  0.991  0.861  0.221  0.022
+                            trained + lighting   1.0  0.999  1.0  1.000  0.989  0.763  0.158  0.015
+79 regions, reference 640   SSCD                 1.0  1.000  1.0  1.000  0.998  0.941  0.355  0.011
+                            trained              1.0  1.000  1.0  1.000  0.990  0.873  0.333  0.056
+                            trained + lighting   1.0  1.000  1.0  1.000  0.983  0.794  0.242  0.038
+
+recall@1, lighting queries
+                                                 100%    75%    50%    25%    10%     5%     2%     1%
+index                       model                                                                     
+1 descriptor, reference 320 SSCD                1.000  0.998  0.999  0.974  0.623  0.231  0.034  0.011
+                            trained             1.000  0.998  0.998  0.966  0.662  0.291  0.085  0.038
+                            trained + lighting  1.000  0.999  0.999  0.987  0.796  0.419  0.142  0.050
+30 regions, reference 320   SSCD                1.000  0.997  0.997  0.978  0.766  0.340  0.034  0.006
+                            trained             0.998  0.997  0.996  0.974  0.767  0.448  0.144  0.032
+                            trained + lighting  1.000  0.998  0.998  0.989  0.905  0.660  0.248  0.052
+30 regions, reference 640   SSCD                1.000  0.997  0.996  0.992  0.952  0.766  0.255  0.036
+                            trained             0.997  0.994  0.996  0.989  0.916  0.659  0.212  0.053
+                            trained + lighting  0.998  0.996  0.998  0.996  0.968  0.813  0.338  0.098
+79 regions, reference 640   SSCD                0.998  0.996  0.995  0.990  0.938  0.755  0.301  0.035
+                            trained             0.997  0.991  0.995  0.984  0.901  0.651  0.294  0.081
+                            trained + lighting  0.998  0.995  0.998  0.995  0.959  0.812  0.446  0.160
+
+uAP, lighting queries
+                                                 100%    75%    50%    25%    10%     5%     2%     1%
+index                       model                                                                     
+1 descriptor, reference 320 SSCD                0.999  0.997  0.997  0.956  0.475  0.075  0.001  0.000
+                            trained             0.999  0.997  0.995  0.945  0.493  0.101  0.006  0.002
+                            trained + lighting  1.000  0.999  0.999  0.971  0.585  0.139  0.012  0.002
+30 regions, reference 320   SSCD                0.999  0.996  0.996  0.970  0.655  0.132  0.001  0.000
+                            trained             0.997  0.995  0.993  0.958  0.612  0.196  0.014  0.001
+                            trained + lighting  1.000  0.998  0.997  0.978  0.718  0.293  0.027  0.001
+30 regions, reference 640   SSCD                0.999  0.996  0.995  0.991  0.932  0.675  0.070  0.001
+                            trained             0.994  0.991  0.993  0.984  0.862  0.459  0.032  0.002
+                            trained + lighting  0.997  0.994  0.997  0.994  0.916  0.532  0.057  0.004
+79 regions, reference 640   SSCD                0.997  0.995  0.994  0.988  0.915  0.650  0.091  0.001
+                            trained             0.994  0.988  0.991  0.977  0.826  0.431  0.063  0.003
+                            trained + lighting  0.996  0.992  0.996  0.991  0.884  0.510  0.102  0.009
+

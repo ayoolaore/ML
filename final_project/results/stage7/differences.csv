@@ -1,0 +1,9 @@
+conditions,comparison,difference,from,to
+clean + seen,"either: SIFT, trained  minus  SIFT",0.09000000000000008,0.07604975191172557,0.1066585695358971
+clean + seen,"either: SIFT, trained  minus  trained",0.0011111111111111738,-0.006575118895080273,0.011627540563647246
+clean + seen,"either: SIFT, trained  minus  fused: SIFT, trained",-0.007333333333333192,-0.01423707642243605,-0.0019612778198728237
+clean + seen,"either: SIFT, trained  minus  either: SIFT, released",0.05888888888888899,0.048253642621321896,0.06759937108960248
+clean + unseen,"either: SIFT, trained  minus  SIFT",0.0485714285714286,0.03691197524245467,0.06152776701339873
+clean + unseen,"either: SIFT, trained  minus  trained",0.10219047619047616,0.08981471081471079,0.11453271420398523
+clean + unseen,"either: SIFT, trained  minus  fused: SIFT, trained",0.05104761904761912,0.0443217736832268,0.06006470747424698
+clean + unseen,"either: SIFT, trained  minus  either: SIFT, released",0.005333333333333412,0.002472123984728991,0.015569075772200779

@@ -1,0 +1,53 @@
+device: cuda | torch 2.11.0+cu130
+81,444 images under /kaggle/input
+examples: ['wikiart/Abstract_Expressionism/aaron-siskind_acolman-1-1955.jpg', 'wikiart/Abstract_Expressionism/aaron-siskind_chicago-1951.jpg', 'wikiart/Abstract_Expressionism/aaron-siskind_chicago-6-1961.jpg']
+wikiart/Impressionism             13060
+wikiart/Realism                   10733
+wikiart/Romanticism                7019
+wikiart/Expressionism              6736
+wikiart/Post_Impressionism         6450
+wikiart/Symbolism                  4528
+wikiart/Art_Nouveau_Modern         4334
+wikiart/Baroque                    4240
+wikiart/Abstract_Expressionism     2782
+wikiart/Northern_Renaissance       2552
+wikiart/Naive_Art_Primitivism      2405
+wikiart/Cubism                     2235
+wikiart/Rococo                     2089
+wikiart/Color_Field_Painting       1615
+wikiart/Pop_Art                    1483
+read the size of 2,000 images (0 unreadable)
+short side (px) at the 5th/25th/50th/75th/95th percentile and max: 1382 1382 1382 1382 1382 1382
+split
+train              70444
+distractor          9000
+negative_source     1000
+query_source        1000
+12,000 queries
+frac
+0.05     309.0
+0.10     437.0
+0.25     691.0
+0.50     977.0
+0.75    1197.0
+1.00    1382.0
+  ref: 128/10,000 (12s)
+  ref: 2,688/10,000 (69s)
+  ref: 5,248/10,000 (136s)
+  ref: 7,808/10,000 (202s)
+  neg_full: 128/1,000 (9s)
+  queries: 128/12,000 (7s)
+  queries: 2,688/12,000 (40s)
+  queries: 5,248/12,000 (72s)
+  queries: 7,808/12,000 (103s)
+  queries: 10,368/12,000 (134s)
+references: (10000, 512) | queries: (12000, 512) | unreadable: 0
+query sources with at least one duplicate in the reference set: 7 of 1000
+dropped 12 negative sources (duplicate in reference set or unreadable), 0 unreadable query sources
+crop area  positives  negatives  recall@1  recall@5   uAP  recall at 0.75  false positives at 0.75  true-pair similarity  negative top-1 similarity
+     100%       1000        988     1.000     1.000 1.000           1.000                      0.0                 1.000                      0.288
+      75%       1000        988     1.000     1.000 1.000           0.993                      0.0                 0.880                      0.281
+      50%       1000        988     1.000     1.000 1.000           0.630                      0.0                 0.758                      0.276
+      25%       1000        988     0.997     1.000 0.995           0.001                      0.0                 0.549                      0.266
+      10%       1000        988     0.903     0.954 0.831           0.000                      0.0                 0.348                      0.256
+       5%       1000        988     0.489     0.670 0.269           0.000                      0.0                 0.244                      0.250
